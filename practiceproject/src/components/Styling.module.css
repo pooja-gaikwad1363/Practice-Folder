@@ -1,0 +1,22 @@
+.container {
+  width: 350px;
+  margin: 20px auto;
+  padding: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.redBackground {
+  background-color: red;
+  color: white;
+}
+
+.greenBackground {
+  background-color: green;
+  color: yellow;
+}
+
+.button {
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid black;
+}
